@@ -11,9 +11,9 @@ public class Main {
         int indicePalavra = 0;
 
         while (indicePalavra < palavra.length) {
-            for (int i = 0; i < alfabeto.length; i++) {
-                if (alfabeto[i] == palavra[indicePalavra]) {
-                    System.out.print(alfabeto[i]);
+            for (char c : alfabeto) {
+                if (c == palavra[indicePalavra]) {
+                    System.out.print(c);
                     indicePalavra++;
                     break;
                 }
